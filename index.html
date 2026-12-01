@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review the Blanket — Real reviews of Pure Country Weavers &amp; Photo Weavers</title>
+<meta name="description" content="Customer reviews, photos and videos of woven cotton blankets from Pure Country Weavers and Photo Weavers. Run by the brands — every rating shown.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#f7f1e6; --paper:#fffaf1; --ink:#1f2433; --muted:#5d6273;
+    --indigo:#23325a; --rust:#b5552b; --gold:#d49a2a; --line:#e4dac7;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0 0 .5em}
+  a{color:var(--indigo)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .placeholder{outline:2px dashed var(--rust);outline-offset:-2px;position:relative}
+  .ph-tag{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:var(--rust);color:#fff;padding:4px 7px;border-radius:4px;margin-bottom:8px}
+
+  /* Ownership disclosure — required, keep visible */
+  .disclosure{background:var(--indigo);color:#fff;font-size:14px;text-align:center;padding:9px 16px}
+  .disclosure a{color:#fff}
+
+  header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  .logo{font-family:Fraunces,serif;font-weight:700;font-size:22px;text-decoration:none;color:var(--ink)}
+  .logo span{color:var(--rust)}
+  nav a{margin-left:18px;text-decoration:none;font-weight:500;font-size:15px;color:var(--muted)}
+  nav a:hover{color:var(--ink)}
+
+  /* Woven texture */
+  .weave{background-color:var(--indigo);background-image:
+    repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 6px,transparent 6px 12px),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.12) 0 6px,transparent 6px 12px);color:#fff}
+
+  .hero{padding:72px 0 64px}
+  .hero h1{font-size:clamp(34px,5vw,56px);max-width:760px}
+  .hero p.lead{font-size:19px;max-width:620px;opacity:.92}
+  .scores{display:flex;gap:18px;flex-wrap:wrap;margin-top:32px}
+  .score{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:18px 22px;min-width:230px}
+  .score .brand{font-size:13px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+  .score .num{font-family:Fraunces,serif;font-size:40px;font-weight:700}
+  .score .stars{color:var(--gold);font-size:20px;letter-spacing:2px}
+  .score small{display:block;opacity:.8}
+  .score.placeholder{outline-color:#f3b38f}
+
+  section{padding:64px 0}
+  .section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+  .section-head h2{font-size:clamp(28px,3.4vw,38px);margin:0}
+  .section-head p{margin:.3em 0 0;color:var(--muted);max-width:560px}
+
+  /* Filters */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+  .chip{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 14px;font:500 14px Inter,sans-serif;cursor:pointer;color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .filters .sep{width:1px;background:var(--line);margin:0 6px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px}
+  .card .stars{color:var(--gold);letter-spacing:2px}
+  .card .meta{font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}
+  .card .badge{font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;background:#ece4d4}
+  .card .badge.pw{background:#e6e9f3}
+  .card .photo{aspect-ratio:4/3;border-radius:10px;background:#e9e0cf;display:grid;place-items:center;color:var(--muted);font-size:13px}
+  .card .reply{font-size:14px;background:#f1ebdf;border-left:3px solid var(--rust);padding:8px 10px;border-radius:6px}
+  .verified{color:#2f7a4d;font-weight:600}
+  .empty{color:var(--muted);display:none}
+
+  /* Video */
+  .video{aspect-ratio:16/9;border-radius:var(--radius);background:#121729;display:grid;place-items:center;color:#cfd4e6;text-align:center;padding:20px}
+  .two{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:center}
+  @media (max-width:820px){.two{grid-template-columns:1fr}}
+
+  .tests{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .test{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .test .ba{display:grid;grid-template-columns:1fr 1fr}
+  .test .ba div{aspect-ratio:1;display:grid;place-items:center;font-size:13px;color:var(--muted);background:#e9e0cf}
+  .test .ba div+div{background:#ddd2bd}
+  .test .body{padding:16px}
+
+  .press{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+  .press .item{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .sponsored{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--rust)}
+
+  .stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .story{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .story blockquote{font-family:Fraunces,serif;font-size:20px;margin:0 0 10px}
+
+  .cta{text-align:center;padding:72px 0}
+  .cta h2{font-size:clamp(30px,4vw,44px)}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+  .btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none}
+  .btn.primary{background:var(--rust);color:#fff}
+  .btn.light{background:#fff;color:var(--indigo)}
+  .btn.ghost{border:1px solid rgba(255,255,255,.6);color:#fff}
+
+  footer{background:var(--ink);color:#c9ccd6;font-size:14px;padding:36px 0}
+  footer a{color:#fff}
+  .alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<!-- Ownership disclosure: keeps the site compliant with the FTC consumer review rule (16 CFR 465.6). Do not remove or hide. -->
+<div class="disclosure">
+  This site is owned and run by <strong>Pure Country Weavers</strong> and <strong>Photo Weavers</strong>. It is not an independent review site. Reviews of every star rating are shown. <a href="#about">How reviews get here</a>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Review<span>the</span>Blanket</a>
+    <nav>
+      <a href="#reviews">Reviews</a>
+      <a href="#made">How it's made</a>
+      <a href="#tested">Wash tests</a>
+      <a href="#stories">Gift stories</a>
+      <a href="#shop">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero weave">
+  <div class="wrap">
+    <h1>Woven cotton blankets, reviewed by the people who own them.</h1>
+    <p class="lead">Read real reviews, see customer photos and watch how each blanket is woven on our looms in the USA. You'll see the good reviews and the critical ones.</p>
+    <div class="scores">
+      <div class="score placeholder">
+        <span class="ph-tag">Placeholder</span>
+        <div class="brand">Pure Country Weavers</div>
+        <div class="num">4.X</div>
+        <div class="stars">★★★★★</div>
+        <small>Based on X,XXX verified reviews · source: review platform</small>
+      </div>
+      <div class="score placeholder">
+        <span class="ph-tag">Placeholder</span>
+        <div class="brand">Photo Weavers</div>
+        <div class="num">4.X</div>
+        <div class="stars">★★★★★</div>
+        <small>Based on X,XXX verified reviews · source: review platform</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Customer reviews</h2>
+        <p>Filter by brand or star rating. We don't remove reviews for being negative.</p>
+      </div>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter reviews">
+      <button class="chip" data-brand="all" aria-pressed="true">All brands</button>
+      <button class="chip" data-brand="pcw" aria-pressed="false">Pure Country Weavers</button>
+      <button class="chip" data-brand="pw" aria-pressed="false">Photo Weavers</button>
+      <span class="sep"></span>
+      <button class="chip" data-stars="all" aria-pressed="true">All ratings</button>
+      <button class="chip" data-stars="5" aria-pressed="false">5★</button>
+      <button class="chip" data-stars="4" aria-pressed="false">4★</button>
+      <button class="chip" data-stars="3" aria-pressed="false">3★</button>
+      <button class="chip" data-stars="low" aria-pressed="false">1–2★</button>
+    </div>
+
+    <!-- REVIEW WALL
+         Option A: replace these sample cards with real reviews.
+         Option B: delete them and paste your review platform's widget (Judge.me / Okendo / Yotpo) here. -->
+    <div class="grid" id="reviewGrid">
+      <article class="card placeholder" data-brand="pcw" data-stars="5">
+        <span class="ph-tag">Placeholder review</span>
+        <div class="stars">★★★★★</div>
+        <p>Sample text: heavier than I expected and the colors match the photos. Washed it four times and no fading.</p>
+        <div class="photo">Customer photo</div>
+        <div class="meta"><span>First name L. · <span class="verified">Verified buyer</span></span><span class="badge">PCW · Design name</span></div>
+      </article>
+      <article class="card placeholder" data-brand="pw" data-stars="5">
+        <span class="ph-tag">Placeholder review</span>
+        <div class="stars">★★★★★</div>
+        <p>Sample text: we gave a woven photo blanket of our wedding picture to my parents for their 40th. My mom cried.</p>
+        <div class="photo">Customer photo</div>
+        <div class="meta"><span>First name L. · <span class="verified">Verified buyer</span></span><span class="badge pw">Photo Weavers</span></div>
+      </article>
+      <article class="card placeholder" data-brand="pcw" data-stars="4">
+        <span class="ph-tag">Placeholder review</span>
+        <div class="stars">★★★★☆</div>
+        <p>Sample text: beautiful tapestry, but a little smaller than I pictured. Check the dimensions before ordering.</p>
+        <div class="meta"><span>First name L. · <span class="verified">Verified buyer</span></span><span class="badge">PCW · Design name</span></div>
+      </article>
+      <article class="card placeholder" data-brand="pw" data-stars="3">
+        <span class="ph-tag">Placeholder review</span>
+        <div class="stars">★★★☆☆</div>
+        <p>Sample text: good quality, but my photo was darker than I expected once woven. Customer service helped me pick a better one.</p>
+        <div class="reply"><strong>Photo Weavers replied:</strong> sample brand reply explaining how photos translate to woven yarn.</div>
+        <div class="meta"><span>First name L. · <span class="verified">Verified buyer</span></span><span class="badge pw">Photo Weavers</span></div>
+      </article>
+      <article class="card placeholder" data-brand="pcw" data-stars="2">
+        <span class="ph-tag">Placeholder review</span>
+        <div class="stars">★★☆☆☆</div>
+        <p>Sample text: shipping took longer than promised for a holiday gift.</p>
+        <div class="reply"><strong>Pure Country Weavers replied:</strong> sample brand reply with what was done to fix it.</div>
+        <div class="meta"><span>First name L. · <span class="verified">Verified buyer</span></span><span class="badge">PCW · Design name</span></div>
+      </article>
+      <article class="card placeholder" data-brand="pcw" data-stars="5">
+        <span class="ph-tag">Placeholder review</span>
+        <div class="stars">★★★★★</div>
+        <p>Sample text: had our first one for over ten years. Just bought two more.</p>
+        <div class="photo">Customer photo</div>
+        <div class="meta"><span>First name L. · <span class="verified">Verified buyer</span></span><span class="badge">PCW · Design name</span></div>
+      </article>
+    </div>
+    <p class="empty" id="emptyMsg">No reviews match these filters yet.</p>
+
+    <p style="margin-top:22px">More reviews: <a class="placeholder" href="#">Pure Country Weavers on Amazon (link placeholder)</a> · <a class="placeholder" href="#">Photo Weavers reviews (link placeholder)</a></p>
+  </div>
+</section>
+
+<section id="made" class="alt">
+  <div class="wrap two">
+    <div class="video placeholder">
+      <div>
+        <span class="ph-tag">Placeholder</span><br>
+        Loom / weaving video<br><small>Paste a YouTube or Vimeo embed here</small>
+      </div>
+    </div>
+    <div>
+      <h2>Woven on our looms, not printed.</h2>
+      <p>Every blanket is woven from cotton yarn on Jacquard looms, so the design is part of the fabric. That's why the colors hold up wash after wash.</p>
+      <p class="placeholder" style="padding:10px"><span class="ph-tag">Confirm</span><br>Mill location, years in business and number of weavers go here.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tested">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Wash and wear tests</h2>
+        <p>Same blanket, photographed new and after repeated washing.</p>
+      </div>
+    </div>
+    <div class="tests">
+      <div class="test placeholder">
+        <div class="ba"><div>New</div><div>After X washes</div></div>
+        <div class="body"><span class="ph-tag">Placeholder</span><h3>Throw blanket</h3><p>Describe the test: wash setting, number of cycles, what changed.</p></div>
+      </div>
+      <div class="test placeholder">
+        <div class="ba"><div>New</div><div>After X washes</div></div>
+        <div class="body"><span class="ph-tag">Placeholder</span><h3>Photo blanket</h3><p>Describe the test: wash setting, number of cycles, what changed.</p></div>
+      </div>
+      <div class="test placeholder">
+        <div class="ba"><div>Bought in 20XX</div><div>Today</div></div>
+        <div class="body"><span class="ph-tag">Placeholder</span><h3>Long-term owner</h3><p>A customer's blanket after years of use, with their story.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Press and creators</h2>
+        <p>Creator content that was paid for or gifted is labeled.</p>
+      </div>
+    </div>
+    <div class="press">
+      <div class="item placeholder"><span class="ph-tag">Placeholder</span><h3>Publication name</h3><p>Short summary of the mention + link.</p></div>
+      <div class="item placeholder"><span class="ph-tag">Placeholder</span><h3>Publication name</h3><p>Short summary of the mention + link.</p></div>
+      <div class="item placeholder"><span class="ph-tag">Placeholder</span><div class="sponsored">Sponsored / gifted</div><h3>Creator video</h3><p>TikTok or YouTube embed from an affiliate.</p></div>
+      <div class="item placeholder"><span class="ph-tag">Placeholder</span><div class="sponsored">Sponsored / gifted</div><h3>Creator video</h3><p>TikTok or YouTube embed from an affiliate.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="stories">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Gift stories</h2>
+        <p>Why people give these blankets.</p>
+      </div>
+    </div>
+    <div class="stories">
+      <div class="story placeholder"><span class="ph-tag">Placeholder</span><blockquote>"Customer quote about a memorial blanket."</blockquote><p>First name, city · Photo Weavers</p></div>
+      <div class="story placeholder"><span class="ph-tag">Placeholder</span><blockquote>"Customer quote about a graduation or wedding gift."</blockquote><p>First name, city · Photo Weavers</p></div>
+      <div class="story placeholder"><span class="ph-tag">Placeholder</span><blockquote>"Customer quote about a family heirloom tapestry."</blockquote><p>First name, city · Pure Country Weavers</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="shop" class="cta weave">
+  <div class="wrap">
+    <h2>Seen enough? Find your blanket.</h2>
+    <p>Shop directly from the people who weave them.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.purecountryweavers.com/">Shop Pure Country Weavers</a>
+      <a class="btn light" href="https://www.photoweavers.com/">Create a Photo Weavers blanket</a>
+      <a class="btn ghost placeholder" href="#">Write a review (link to review form)</a>
+    </div>
+  </div>
+</section>
+
+<footer id="about">
+  <div class="wrap">
+    <p><strong>About this site.</strong> ReviewTheBlanket.com is owned and operated by Pure Country Weavers and Photo Weavers. Reviews come from verified purchases through our review platform and are shown at every star rating. We may reply to reviews, but we don't edit them or remove them for being negative. Creator content that was paid for or that used gifted product is labeled "Sponsored / gifted."</p>
+    <p>© <span id="yr"></span> Pure Country Weavers · Photo Weavers</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const state = { brand: 'all', stars: 'all' };
+  const cards = [...document.querySelectorAll('#reviewGrid .card')];
+  const empty = document.getElementById('emptyMsg');
+  function apply() {
+    let shown = 0;
+    cards.forEach(c => {
+      const s = Number(c.dataset.stars);
+      const okBrand = state.brand === 'all' || c.dataset.brand === state.brand;
+      const okStars = state.stars === 'all' || (state.stars === 'low' ? s <= 2 : s === Number(state.stars));
+      const show = okBrand && okStars;
+      c.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  document.querySelectorAll('.chip').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const key = btn.dataset.brand !== undefined ? 'brand' : 'stars';
+      state[key] = btn.dataset[key];
+      document.querySelectorAll(`.chip[data-${key}]`).forEach(b => b.setAttribute('aria-pressed', b === btn));
+      apply();
+    });
+  });
+</script>
+</body>
+</html>
