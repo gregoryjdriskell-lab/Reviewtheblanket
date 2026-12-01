@@ -10,6 +10,6 @@ One-page review and media hub for Pure Country Weavers and Photo Weavers. Plain 
 
 ## Hosting on GitHub Pages
 1. Repo Settings → Pages → Source: deploy from branch `main`, folder `/ (root)`.
-2. The `CNAME` file already points at `reviewtheblanket.com`.
+2. Preview URL: https://gregoryjdriskell-lab.github.io/reviewtheblanket/ (works once Pages is on). When the domain is ready, add a `CNAME` file containing `reviewtheblanket.com`.
 3. At your domain registrar, add DNS records for GitHub Pages (A records for the apex domain, CNAME for `www` → `<user>.github.io`).
 4. Back in Settings → Pages, tick "Enforce HTTPS" once the certificate is issued.
